@@ -164,17 +164,68 @@
 
 // console.log(names.slice(1,3)); // Output: ["Elham", "Mazero"]
 
-let admins = ["Ahmed", "Rajab", "Hatim"];
-let employees = ["Amr", "Omar", "Osama", "Sayed"];
+// let admins = ["Ahmed", "Rajab", "Hatim"];
+// let employees = ["Amr", "Omar", "Osama", "Sayed"];
 
-let container = document.querySelector(".container");
-container.innerHTML = `
-  <h1>Admins count: ${admins.length}</h1>
-  <ul>
-    ${admins.map((admin) => `<li>${admin}</li>`).join("")}
-  </ul>
-  <h1>Employees count: ${employees.length}</h1>
-  <ul>
-    ${employees.map((employee) => `<li>${employee}</li>`).join("")}
-  </ul>
-`;
+// let container = document.querySelector(".container");
+// container.innerHTML = `
+//   <h1>Admins count: ${admins.length}</h1>
+//   <ul>
+//     ${admins.map((admin) => `<li>${admin}</li>`).join("")}
+//   </ul>
+//   <h1>Employees count: ${employees.length}</h1>
+//   <ul>
+//     ${employees.map((employee) => `<li>${employee}</li>`).join("")}
+//   </ul>
+// `;
+
+// Functions
+// function sayHello(name) { // Parameter 'name' is used to receive the value when the function is called
+//     return `Hello, ${name}!`; // This will return a string that includes the value of 'name'
+// }
+
+// console.log(sayHello("Hatim")); // Output: Hello, Hatim!  // Argument "Hatim" is passed to the function when it is called
+
+// // Arrow function
+// const sayHelloArrow = (name) => {
+//     return `Hello, ${name}!`;
+// }
+// console.log(sayHelloArrow("Hatim")); // Output: Hello, Hatim!
+
+// let hello = sayHelloArrow("Hatim");
+// console.log(hello); // Output: Hello, Hatim!
+
+// const calc = (num1, num2) => {
+//     return num1 + num2;
+// };
+
+// let result = calc(5, 10);
+// console.log(result); // Output: 15
+
+// Interrupting the loop
+// const interruptLoop = () => {
+//   for (let i = 0; i < 10; i++) {
+//     if (i === 5) break; // This will exit the loop when i is equal to 5
+//     console.log(i); // This will print the value of i until it reaches 5
+//   }
+// };
+
+// interruptLoop(); // Output: 0 1 2 3 4
+
+// const sayHello = (name, age) => {
+//   age = age || "unknown"; // This will assign "unknown" to age if it is not provided or is falsy
+//   return `Hello, ${name}! You are ${age} years old.`;
+// };
+
+
+// console.log(sayHello("Hatim", 20)); // Output: Hello, Hatim! You are 20 years old.
+// console.log(sayHello("Hatim")); // Output: Hello, Hatim! You are unknown years old.
+
+// Function With Default Parameters
+// const sayHello = (name, age = "unknown") => { // This will assign "unknown" to age if it is not provided
+//   return `Hello, ${name}! You are ${age} years old.`;
+// };
+
+// console.log(sayHello("Hatim", 20)); // Output: Hello, Hatim! You are 20 years old.
+// console.log(sayHello("Hatim")); // Output: Hello, Hatim! You are unknown years old.
+
